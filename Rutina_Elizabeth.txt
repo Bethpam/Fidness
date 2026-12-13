@@ -1,0 +1,13 @@
+RUTINA: Rutina de piernas
+Fecha de creación: 2026-11-10
+--------------------------------
+Nombre: Sentadilla
+Tipo: Pierna
+Descripción: Ejercicio para fortalecer las piernas
+Dificultad: Intermedio
+--------------------------------
+Nombre: Prensa de piernas
+Tipo: Pierna
+Descripción: Ejercicio realizado en una máquina
+Dificultad: Principiante
+--------------------------------

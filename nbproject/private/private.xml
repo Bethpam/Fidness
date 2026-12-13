@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project-private xmlns="http://www.netbeans.org/ns/project-private/1">
+    <editor-bookmarks xmlns="http://www.netbeans.org/ns/editor-bookmarks/2" lastBookmarkId="0"/>
+    <open-files xmlns="http://www.netbeans.org/ns/projectui-open-files/2">
+        <group>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Main.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Usuario.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/GestorUsuarios.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Rutina.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/GestorEjercicios.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Ejercicio.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/EjercicioBrazo.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/EjercicioEspalda.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/EjercicioPierna.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Exportable.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/EjercicioNoEncontradoException.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/RutinaVaciaException.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/CredencialesInvalidasException.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/VentanaInicioSesion.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/VentanaPrincipal.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Conexion.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/EjercicioDAO.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/servidor/HiloServidor.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/servidor/Servidor.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/servidor/MainServidor.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/ClienteSocket.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/UsuarioDAO.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/Solicitud.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/PruebaUsuariosSocket.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/VentanaRegistro.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/VentanaCrearRutina.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/GestorRutinas.java</file>
+            <file>file:/C:/U%20Fidelitas/Programación%20cliente%20-%20servidor%20concurrente/Semana%209/ProyectoFinalPCS/src/proyectofinalpcs/VentanaMisRutinas.java</file>
+        </group>
+    </open-files>
+</project-private>
